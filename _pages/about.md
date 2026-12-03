@@ -28,7 +28,7 @@ redirect_from:
 
 Welcome! I am currently a tenure-track professor in the School of Computer Science and Technology at <a href='https://www.en.sdu.edu.cn/'>Shandong University</a>, working with <a href='https://scholar.google.com/citations?user=O1yGhH0AAAAJ&hl=en'>Prof. Xiuzhen Cheng</a>. Prior to SDU, I was a Post-doctoral Fellow at <a href='https://hkust.edu.hk/'>the Hong Kong University of Science and Technology (HKUST)</a>, under the guidance of <a href='https://scholar.google.com/citations?user=XTlaQMkAAAAJ&hl=zh-CN'>Prof. Qian Zhang</a>. Prior to HKUST, I received my Ph.D. in Computer Science from <a href='https://www.whu.edu.cn/'>Wuhan University (WHU)</a> in 2022, under the supervision of <a href='https://scholar.google.com/citations?user=ax6CbMgAAAAJ'>Prof. Yanjiao Chen</a>. I also obtained my master's degree from WHU. Additionally, I spent my senior year as a visiting student at the <a href='https://usslab.org/'> USSLAb</a> of <a href='https://www.zju.edu.cn/'>Zhejiang University (ZJU)</a>. 
 
-My research interests include mobile and ubiquitous computing, smart healthcare, and IoT/AI security. 
+My research focuses on AI for healthcare and ubiquitous computing. I develop computational methods and intelligent systems for early screening, clinical decision support, and long-term care, with an emphasis on patient privacy and model robustness.
 
 薛梦，山东大学计算机科学与技术学院研究员，齐鲁青年学者，辅助生殖与生育健康教育部重点实验室成员。主要从事智能健康计算与医疗人工智能研究，面向帕金森病、青光眼等疾病，研究支持早期筛查、辅助诊断与长期健康管理的计算方法和智能系统。发表CCF A 类论文 16 篇，获得国家发明专利授权2项。主持山东省自然科学基金重大基础研究项目课题和青年项目，参与国家重点研发计划项目。现任中国计算机学会普适计算专委会执行委员，担任WWW‘26会议程序委员会委员，以及UbiComp/IMWUT’25，UbiComp/IMWUT’24、ACM Health、TDSC、TIFS、Neural Networks、IST、Network等知名会议/期刊的审稿人。
 
