@@ -33,7 +33,6 @@ My research focuses on AI for healthcare and ubiquitous computing. I develop com
 薛梦，山东大学计算机科学与技术学院研究员，齐鲁青年学者，辅助生殖与生育健康教育部重点实验室成员。主要研究方向为智能健康计算与医疗人工智能，致力于开发支持疾病早期筛查、辅助诊断与长期健康管理的计算方法和智能系统。发表CCF A 类论文 16 篇，获得国家发明专利授权2项。主持山东省自然科学基金重大基础研究项目课题和青年项目。现任中国计算机学会普适计算专委会执行委员，担任WWW‘26会议程序委员会委员，以及UbiComp/IMWUT’25，UbiComp/IMWUT’24、ACM Health、TMC、TDSC、TIFS、Neural Networks、IST、Network等知名会议/期刊的审稿人。
 
 # 🔥 News 
-- *2026.12*: &nbsp; Serving as a Guest Editor for the Special Issue “Wearable and Wireless Sensing for Physiological and Health Monitoring” in Biosensors.
 - *2026.11*: &nbsp; 🎉🎉 One paper is accepted by ACM MobiCom 2027 (CCF A)! 
 - *2026.09*: &nbsp; 🎉🎉 One paper is accepted by UbiComp/IMWUT 2027 (CCF A)! 
 - *2026.08*: &nbsp; Invited to serve on the TPC for IEEE PIC 2026. 
